@@ -1,0 +1,18 @@
+<div class="row">
+    <div class="col-12 text-center">
+        <div class="btn-group">
+            <button type="button" (click)="changeTab('Warehouse')" class="btn" 
+            [ngClass]="currentComponent == 'Warehouse' ? 'btn-success' : 'btn-primary'">Warehouse</button>
+            <button type="button" (click)="changeTab('ProductType')" class="btn"
+            [ngClass]="currentComponent == 'ProductType' ? 'btn-success' : 'btn-primary'">Product Type</button>
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-12" *ngIf="currentComponent == 'Warehouse'">
+        <app-warehouse></app-warehouse>
+    </div>
+    <div class="col-12" *ngIf="currentComponent == 'ProductType'">
+        <app-product-type></app-product-type>
+    </div>
+</div>
